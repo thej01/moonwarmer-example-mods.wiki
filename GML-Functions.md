@@ -1,9 +1,10 @@
 This is a list of *all* the GML API functions that Moonwarmer provides.
 
 # NOTICE before using API functions...
-Before using any of these, it is *extremely recommended* that you check if Moonwarmer exists first.
+> [!CAUTION]
+> Before using any of these, it is *extremely recommended* that you check if Moonwarmer exists first.
 
-You can check for Moonwarmer by doing this (you can store if moonwarmer exists in a global variable or something):
+You can check for Moonwarmer by doing *this* (you can store if moonwarmer exists in a global variable or something):
 ```gml
 var moonwarmer = false;
 if (script_exists("gml_GlobalScript_moonwarmer_version"))
@@ -103,7 +104,9 @@ This function returns an array of all installed Moonwarmer mods in the data.win 
 
 Each array entry contains the mod's `packageID`
 
-The array is sorted from most recently imported -> least recently imported mods.
+> [!IMPORTANT]
+> The array is sorted from most recently imported -> least recently imported mods.
+
 Example use:
 
 ```gml
